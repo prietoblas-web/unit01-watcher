@@ -5,9 +5,9 @@
   "pulse": "ok",
   "hearing": "ok",
   "voice": "ok",
-  "routine": "pending",
+  "routine": "ok",
   "memory": "normal",
-  "swap_pct": 83,
-  "probe_ts": 1796315842,
+  "swap_pct": 77,
+  "probe_ts": 1796374825,
   "source": "pull"
 }
