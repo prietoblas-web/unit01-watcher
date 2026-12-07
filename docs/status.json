@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "overall": "degraded",
+  "overall": "alive",
   "body": "ok",
   "pulse": "ok",
   "hearing": "ok",
-  "voice": "down",
+  "voice": "ok",
   "routine": "ok",
   "memory": "normal",
-  "swap_pct": 76,
-  "probe_ts": 1796611807,
+  "swap_pct": 79,
+  "probe_ts": 1796646058,
   "source": "pull"
 }
