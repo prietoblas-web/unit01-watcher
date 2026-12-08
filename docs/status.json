@@ -7,7 +7,7 @@
   "voice": "ok",
   "routine": "ok",
   "memory": "normal",
-  "swap_pct": 79,
-  "probe_ts": 1796646058,
+  "swap_pct": 75,
+  "probe_ts": 1796696690,
   "source": "pull"
 }
