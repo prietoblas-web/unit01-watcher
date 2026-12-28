@@ -70,6 +70,7 @@
     degraded:  { cls: "bg-amber", color: "warn", label: "DEGRADED",     sub: "a channel is deaf or a daily job failed" },
     adler_down:{ cls: "bg-amber", color: "warn", label: "ADLER QUIET",  sub: "machine up, Adler not responding" },
     silent:    { cls: "bg-red",   color: "bad",  label: "UNIT-01 DEAD", sub: "machine unreachable" },
+    paused:    { cls: "bg-dim",   color: "dim",  label: "PAUSED",       sub: "switch off, nothing is probed or sent" },
     unknown:   { cls: "bg-dim",   color: "dim",  label: "…",            sub: "no reading yet" }
   };
   function lvl(name, v) {
@@ -103,7 +104,8 @@
     var ageEl = document.getElementById("probe-age");
     ageEl.textContent = "probe " + ago(age);
     // Scheduled probes can lag; flag a stale probe so a frozen snapshot is obvious.
-    ageEl.className = (age !== null && age > 1200) ? "bad" : "";
+    ageEl.className = (age !== null && age > 1200 && s.overall !== "paused") ? "bad" : "";
+    if (s.overall === "paused") { ageEl.textContent = "paused"; renderKeeper("PAUSED", "dim", "switch off"); }
     // The runbook appears exactly when UNIT-01 is presumed dead.
     showProtocol(s.overall === "silent");
   }

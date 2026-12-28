@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "overall": "alive",
-  "body": "ok",
-  "pulse": "ok",
-  "hearing": "ok",
-  "voice": "ok",
-  "routine": "pending",
-  "memory": "warn",
-  "swap_pct": 61,
-  "probe_ts": 1798486294,
-  "source": "pull"
+  "overall": "paused",
+  "body": "unknown",
+  "pulse": "unknown",
+  "hearing": "unknown",
+  "voice": "unknown",
+  "routine": "unknown",
+  "memory": "unknown",
+  "swap_pct": null,
+  "probe_ts": null,
+  "source": "paused"
 }
