@@ -4,7 +4,7 @@ The watcher is switched off. The wall it reported to has been taken down, so the
 probe is paused to avoid false alarms. Nothing was deleted.
 
 - Built: 29 Dec 2026, branch `dms-pause`
-- Switched off: _(date filled in on go-live)_
+- Switched off: 29 Dec 2026, 10:20 Sydney time (probe disabled, wall PAUSED)
 
 ## What is off
 
@@ -23,6 +23,6 @@ probe is paused to avoid false alarms. Nothing was deleted.
 4. Run the probe once by hand (`gh workflow run probe -R prietoblas-web/unit01-watcher`).
    Check that it reports `alive`.
 
-Known issue at pause time: from 21 Dec 2026 until the pause, the probe reported `silent`
-on every run. That fault was logged privately and not fixed. Fix it before step 3, or the
-first run alerts straight away.
+Known issue: from 21 Dec 2026 the probe reported `silent` on every run. It cleared on its
+own on 29 Dec 2026 at 06:31 Sydney time (last run before the pause: `alive`). The cause was
+not found, so check the first manual run in step 4.
